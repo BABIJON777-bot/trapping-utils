@@ -25,7 +25,7 @@ All commands require creative mode.
 
 ## Requirements
 
-- Minecraft 26.3
+- Minecraft 26.2
 - Fabric Loader 0.20.1 or newer
 - Fabric API
 - Fabric Language Kotlin

@@ -32,8 +32,7 @@ dependencies {
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 	implementation "net.fabricmc:fabric-language-kotlin:${project.fabric_kotlin_version}"
 
-	// Compile-time only: the mod must keep working when Mod Menu is not installed.
-	compileOnly "maven.modrinth:modmenu:21.0.0"
+	compileOnly "maven.modrinth:modmenu:20.0.4"
 }
 
 processResources {

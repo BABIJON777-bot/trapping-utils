@@ -45,15 +45,7 @@ object TrappingUtilsClient : ClientModInitializer {
         HudElementRegistry.addLast(TrappingUtils.id("counter_hud"), CounterHud)
     }
 
-    private fun handleKeybinds(client: Minecraft) {/**
- * Vanilla projectiles use a pick radius of 1.0 for ray tracing. That makes the
- * 0.3125-wide wind charge hitbox effectively 2.3125 blocks wide and blocks
- * block placement/interaction around stacked wind charges.
- *
- * In 26.x [Projectile.getPickRadius] is declared on [Projectile] itself (wind
- * charges only inherit it), so the injection has to live there. The instanceof
- * guard limits the fix to wind charges and the config toggle keeps it optional.
- */
+    private fun handleKeybinds(client: Minecraft) {
         if (client.gui.screen() != null) {
             return
         }
