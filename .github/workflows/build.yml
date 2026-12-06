@@ -28,9 +28,9 @@ jobs:
         run: rm -f build/libs/*-sources.jar
 
       - name: Create GitHub release
-        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+        if: github.event_name == 'push' && github.ref_type == 'branch'
         uses: softprops/action-gh-release@v2
         with:
           tag_name: commit-${{ github.sha }}
-          name: Build ${{ github.sha }}
+          name: Build ${{ github.ref_name }}
           files: build/libs/*
