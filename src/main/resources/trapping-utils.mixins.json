@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "bar__3.trappingutils.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"ArrowLifeAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

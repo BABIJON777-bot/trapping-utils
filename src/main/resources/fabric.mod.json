@@ -1,0 +1,45 @@
+{
+	"schemaVersion": 1,
+	"id": "trapping-utils",
+	"version": "${version}",
+	"name": "Trapping Utils",
+	"description": "Railgun?,Traps?",
+	"authors": [
+		"bar__3",
+		"ArbuzikNew(Moral Support)"
+	],
+	"license": "CC-BY-NC-SA-4.0",
+	"icon": "assets/trapping-utils/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			{
+				"value": "bar__3.trappingutils.client.TrappingUtilsClient",
+				"adapter": "kotlin"
+			}
+		],
+		"modmenu": [
+			{
+				"value": "bar__3.trappingutils.client.modmenu.TrappingUtilsModMenu",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"mixins": [
+		"trapping-utils.mixins.json",
+		{
+			"config": "trapping-utils.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
