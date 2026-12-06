@@ -32,5 +32,5 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: commit-${{ github.sha }}
-          name: Build ${{ github.sha }}
+          name: Build ${{ github.ref_name }}
           files: build/libs/*
