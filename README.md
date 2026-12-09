@@ -19,6 +19,7 @@ Keybinds are unbound by default. Set them in the vanilla controls menu.
 All commands require creative mode.
 
 - `/tu tntcart <count>`
+- `/tu snowgolem <count>`
 - `/tu arrow line [count]`
 - `/tu arrow point [randomness]`
 - `/tu arrowlinespread [value]`
