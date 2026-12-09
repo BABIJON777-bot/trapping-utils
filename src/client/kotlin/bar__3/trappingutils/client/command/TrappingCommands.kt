@@ -45,6 +45,19 @@ object TrappingCommands {
                             ),
                     )
                     .then(
+                        ClientCommands.literal("snowgolem")
+                            .then(
+                                ClientCommands.argument("count", IntegerArgumentType.integer(1, 500))
+                                    .executes { context ->
+                                        spawnEntities(
+                                            context.source,
+                                            "minecraft:snow_golem",
+                                            IntegerArgumentType.getInteger(context, "count"),
+                                        )
+                                    },
+                            ),
+                    )
+                    .then(
                         ClientCommands.literal("arrow")
                             .then(
                                 ClientCommands.literal("line")
