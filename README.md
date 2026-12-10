@@ -23,6 +23,7 @@ All commands require creative mode.
 - `/tu arrow line [count]`
 - `/tu arrow point [randomness]`
 - `/tu arrowlinespread [value]`
+- `/tu snowgolem [value]`
 
 ## Requirements
 
